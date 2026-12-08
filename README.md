@@ -1,3 +1,4 @@
+
 # Employee Management System
 
 ## About Project
@@ -24,10 +25,10 @@ It is used to create and display employee details.
 2. Open Python file.
 3. Run the program.
 
+## Project Output
 
-##  Project Output
+### Screenshot 1
+![Screenshot 1](images/screenshot1.png)
 
-Here is the sample output of the program:
-
-![Screenshot](screenshort 2026-12-08 173420.png)  
-![Screenshot](screenshort 2026-12-08 174711.png)  
+### Screenshot 2
+![Screenshot 2](images/screenshot2.png)
