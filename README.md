@@ -28,7 +28,8 @@ It is used to create and display employee details.
 ## Project Output
 
 ### Screenshot 1
-![Screenshot 1](images/screenshot1.png)
+![Screenshot 1](images/1.png)
 
 ### Screenshot 2
-![Screenshot 2](images/screenshot2.png)
+![Screenshot 2](images/2.png)
+
